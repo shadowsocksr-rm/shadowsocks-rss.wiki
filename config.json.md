@@ -1,5 +1,4 @@
-{
-    "server": "0.0.0.0",
+"server": "0.0.0.0",
     "server_ipv6": "::",
     "server_port": 8388,
     "local_address": "127.0.0.1",
@@ -20,4 +19,3 @@
     "connect_verbose_info": 0,
     "redirect": "",
     "fast_open": false
-}
