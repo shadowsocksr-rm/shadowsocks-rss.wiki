@@ -4,7 +4,7 @@
     "local_address": "127.0.0.1",
     "local_port": 1080,
 
-    "password": "jonny1002",
+    "password": "12345678",
     "timeout": 120,
     "udp_timeout": 60,
     "method": "aes-128-ctr",
